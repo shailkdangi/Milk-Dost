@@ -1,0 +1,8 @@
+node_modules/
+.env
+.expo/
+dist/
+npm-debug.log*
+.DS_Store
+backend/.vercel
+mobile/.env
